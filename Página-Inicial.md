@@ -1,4 +1,4 @@
-# Bem vindo a wiki oficial da StudySphere!
+Bem vindo a wiki oficial da StudySphere!
 Aqui você encontra: novidades, notícias, patch notes e um pouco da história dos autores desse projeto!
 
 
